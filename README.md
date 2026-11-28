@@ -1,4 +1,4 @@
-# DocScan – a CamScanner-style Android app
+# DocScan – a scanner Android app
 
 Kotlin + Jetpack Compose app built on Google ML Kit.
 
